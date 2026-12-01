@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>かぞくのけいず</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="hero">
+
+        <nav class="navbar">
+
+            <div class="logo">
+                マイファミリー
+            </div>
+
+            <button id="themeButton" class="theme-button">
+                🌙
+            </button>
+
+        </nav>
+
+
+        <div class="hero-content">
+
+            <p id="greeting" class="subtitle">
+                こんにちは
+            </p>
+
+            <h1>
+                かぞくのけいず
+            </h1>
+
+            <p class="description">
+                わたしのたいせつなかぞくをしょうかいします
+            </p>
+
+            <button id="viewFamilyButton" class="family-button">
+                かぞくをみる
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================
+         FAMILY TREE
+    ========================== -->
+
+    <main id="familySection" class="family-tree">
+
+
+        <!-- =========================
+             AYAH
+        ========================== -->
+
+        <section class="family-side">
+
+            <div class="side-title">
+
+                <span>
+                    ちちがわ
+                </span>
+
+                <h2>
+                    ちちのかぞく
+                </h2>
+
+            </div>
+
+
+            <div class="grandparents">
+
+
+                <!-- KAKEK AYAH -->
+
+                <div
+                    class="person-card"
+                    data-name="おじいさん"
+                    data-relation="ちちがわのおじいさん"
+                >
+
+                    <div class="person-icon">
+                        👴
+                    </div>
+
+                    <div>
+
+                        <span class="relation">
+                            おじいさん
+                        </span>
+
+                        <h3>
+                            おじいさん
+                        </h3>
+
+                        <p>
+                            ちちがわのおじいさん
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- NENEK AYAH -->
+
+                <div
+                    class="person-card"
+                    data-name="おばあさん"
+                    data-relation="ちちがわのおばあさん"
+                >
+
+                    <div class="person-icon">
+                        👵
+                    </div>
+
+                    <div>
+
+                        <span class="relation">
+                            おばあさん
+                        </span>
+
+                        <h3>
+                            おばあさん
+                        </h3>
+
+                        <p>
+                            ちちがわのおばあさん
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="connector"></div>
+
+
+            <!-- AYAH -->
+
+            <div class="center-person">
+
+                <div
+                    class="person-card main-card"
+                    data-name="おとうさん"
+                    data-relation="わたしのちち"
+                >
+
+                    <div class="person-icon">
+                        👨
+                    </div>
+
+                    <div>
+
+                        <span class="relation">
+                            おとうさん
+                        </span>
+
+                        <h3>
+                            おとうさん
+                        </h3>
+
+                        <p>
+                            わたしのちち
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             IBU
+        ========================== -->
+
+        <section class="family-side">
+
+            <div class="side-title">
+
+                <span>
+                    ははがわ
+                </span>
+
+                <h2>
+                    ははのかぞく
+                </h2>
+
+            </div>
+
+
+            <div class="grandparents">
+
+
+                <!-- KAKEK IBU -->
+
+                <div
+                    class="person-card"
+                    data-name="おじいさん"
+                    data-relation="ははがわのおじいさん"
+                >
+
+                    <div class="person-icon">
+                        👴
+                    </div>
+
+                    <div>
+
+                        <span class="relation">
+                            おじいさん
+                        </span>
+
+                        <h3>
+                            おじいさん
+                        </h3>
+
+                        <p>
+                            ははがわのおじいさん
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- NENEK IBU -->
+
+                <div
+                    class="person-card"
+                    data-name="おばあさん"
+                    data-relation="ははがわのおばあさん"
+                >
+
+                    <div class="person-icon">
+                        👵
+                    </div>
+
+                    <div>
+
+                        <span class="relation">
+                            おばあさん
+                        </span>
+
+                        <h3>
+                            おばあさん
+                        </h3>
+
+                        <p>
+                            ははがわのおばあさん
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="connector"></div>
+
+
+            <!-- IBU -->
+
+            <div class="center-person">
+
+                <div
+                    class="person-card main-card"
+                    data-name="おかあさん"
+                    data-relation="わたしのはは"
+                >
+
+                    <div class="person-icon">
+                        👩
+                    </div>
+
+                    <div>
+
+                        <span class="relation">
+                            おかあさん
+                        </span>
+
+                        <h3>
+                            おかあさん
+                        </h3>
+
+                        <p>
+                            わたしのはは
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             ORANG TUA
+        ========================== -->
+
+        <section class="parents-section">
+
+            <div class="parents-line"></div>
+
+
+            <div class="parents">
+
+                <div
+                    class="parent"
+                    data-name="おとうさん"
+                    data-relation="ちち"
+                >
+
+                    <span>
+                        ちち
+                    </span>
+
+                    <h3>
+                        おとうさん
+                    </h3>
+
+                </div>
+
+
+                <div class="marriage">
+                    ♡
+                </div>
+
+
+                <div
+                    class="parent"
+                    data-name="おかあさん"
+                    data-relation="はは"
+                >
+
+                    <span>
+                        はは
+                    </span>
+
+                    <h3>
+                        おかあさん
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================
+             ANAK
+        ========================== -->
+
+        <section class="children-section">
+
+            <div class="child-connector"></div>
+
+
+            <div
+                class="child-card"
+                data-name="わたし"
+                data-relation="こども"
+            >
+
+                <div class="child-icon">
+                    👩
+
+                </div>
+
+                <div>
+
+                    <span class="relation">
+                        こども
+                    </span>
+
+                    <h2>
+                        わたし
+                    </h2>
+
+                    <p>
+                        かぞくのたいせつないちいん
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================
+         MODAL
+    ========================== -->
+
+    <div id="familyModal" class="modal">
+
+        <div class="modal-content">
+
+            <button id="closeModal" class="close-button">
+                ×
+            </button>
+
+            <div id="modalIcon" class="modal-icon">
+                👨
+            </div>
+
+            <span id="modalRelation">
+                ちち
+            </span>
+
+            <h2 id="modalName">
+                おとうさん
+            </h2>
+
+            <p id="modalDescription">
+                かぞくのたいせつないちいんです。
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <p>
+            かぞくは わたしの たいせつなたからものです。
+        </p>
+
+        <span>
+            © <span id="currentYear"></span> マイファミリー
+        </span>
+
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+

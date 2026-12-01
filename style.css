@@ -1,0 +1,895 @@
+
+/* ========================================
+   1. RESET DAN PENGATURAN DASAR
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Noto Sans JP", "Yu Gothic", sans-serif;
+    background: #FFF7FB;
+    color: #493746;
+    line-height: 1.7;
+    transition: background 0.4s ease, color 0.4s ease;
+}
+
+
+/* ========================================
+   2. HEADER
+======================================== */
+
+.hero {
+    min-height: 390px;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(
+        135deg,
+        #FCE7F3,
+        #EDE9FE,
+        #FFF7FB
+    );
+    border-bottom: 1px solid #F1D4E5;
+    transition: background 0.4s ease;
+}
+
+
+/* Navbar */
+
+.navbar {
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 22px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #A83B78;
+}
+
+
+/* Tombol tema */
+
+.theme-button {
+    width: 44px;
+    height: 44px;
+    border: 1px solid #E9C8DF;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.8);
+    cursor: pointer;
+    font-size: 19px;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.theme-button:hover {
+    transform: rotate(20deg) scale(1.08);
+    background: #FFFFFF;
+}
+
+
+/* ========================================
+   3. HERO CONTENT
+======================================== */
+
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 45px 20px 55px;
+}
+
+.subtitle {
+    font-size: 14px;
+    letter-spacing: 4px;
+    color: #C04483;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+    color: #6E3C68;
+}
+
+.description {
+    color: #816B80;
+    font-size: 15px;
+    margin-bottom: 28px;
+}
+
+
+/* ========================================
+   4. TOMBOL LIHAT KELUARGA
+======================================== */
+
+.family-button {
+    border: none;
+    border-radius: 30px;
+    padding: 13px 30px;
+    background: #D9468D;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(217, 70, 141, 0.2);
+    transition: transform 0.25s ease,
+                background 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.family-button:hover {
+    transform: translateY(-4px);
+    background: #BE3478;
+    box-shadow: 0 12px 25px rgba(217, 70, 141, 0.3);
+}
+
+.family-button:active {
+    transform: scale(0.97);
+}
+
+
+/* ========================================
+   5. BAGIAN POHON KELUARGA
+======================================== */
+
+.family-tree {
+    max-width: 1150px;
+    margin: 75px auto;
+    padding: 0 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px 40px;
+}
+
+
+/* ========================================
+   6. JUDUL KELUARGA AYAH DAN IBU
+======================================== */
+
+.side-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.side-title span {
+    display: inline-block;
+    font-size: 12px;
+    color: #C04483;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.side-title h2 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #6E3C68;
+}
+
+
+/* ========================================
+   7. KARTU KAKEK DAN NENEK
+======================================== */
+
+.grandparents {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+
+/* ========================================
+   8. KARTU ANGGOTA KELUARGA
+======================================== */
+
+.person-card {
+    background: #FFFFFF;
+    border: 1px solid #F0D9E8;
+    border-radius: 18px;
+    padding: 20px 16px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    box-shadow: 0 8px 25px rgba(150, 85, 125, 0.07);
+    cursor: pointer;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                background 0.3s ease,
+                border-color 0.3s ease;
+    opacity: 0;
+    transform: translateY(25px);
+    animation: cardAppear 0.7s ease forwards;
+}
+
+.person-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(150, 85, 125, 0.15);
+    border-color: #D98AB8;
+}
+
+
+/* Animasi kartu */
+
+.person-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.person-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.main-card {
+    animation-delay: 0.3s;
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ========================================
+   9. IKON ANGGOTA KELUARGA
+======================================== */
+
+.person-icon {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FCE7F3;
+    font-size: 26px;
+    transition: transform 0.3s ease,
+                background 0.3s ease;
+}
+
+.person-card:hover .person-icon {
+    transform: scale(1.1) rotate(3deg);
+}
+
+
+/* ========================================
+   10. TEKS DI DALAM KARTU
+======================================== */
+
+.relation {
+    font-size: 11px;
+    color: #C04483;
+    letter-spacing: 1px;
+}
+
+.person-card h3 {
+    font-size: 16px;
+    margin: 4px 0;
+    overflow-wrap: anywhere;
+}
+
+.person-card p {
+    font-size: 11px;
+    color: #927F90;
+}
+
+
+/* ========================================
+   11. GARIS PENGHUBUNG KELUARGA
+======================================== */
+
+.connector {
+    width: 2px;
+    height: 45px;
+    background: #D9A7C8;
+    margin: 0 auto;
+}
+
+
+/* ========================================
+   12. KARTU UTAMA AYAH DAN IBU
+======================================== */
+
+.center-person {
+    display: flex;
+    justify-content: center;
+}
+
+.main-card {
+    min-width: 230px;
+    border: 2px solid #E8A9CE;
+    background: #FFF0F7;
+}
+
+
+/* ========================================
+   13. BAGIAN ORANG TUA
+======================================== */
+
+.parents-section {
+    grid-column: 1 / -1;
+    margin-top: 10px;
+    position: relative;
+}
+
+.parents-line {
+    width: 50%;
+    height: 2px;
+    background: #D9A7C8;
+    margin: 0 auto 25px;
+}
+
+.parents {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+
+/* Kartu ayah dan ibu */
+
+.parent {
+    background: #FFFFFF;
+    padding: 20px 45px;
+    border: 1px solid #F0D9E8;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(150, 85, 125, 0.07);
+    cursor: pointer;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease,
+                background 0.3s ease;
+}
+
+.parent:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(150, 85, 125, 0.14);
+}
+
+.parent span {
+    font-size: 12px;
+    color: #C04483;
+}
+
+.parent h3 {
+    margin-top: 5px;
+    font-size: 17px;
+}
+
+
+/* Animasi hati */
+
+.marriage {
+    font-size: 27px;
+    color: #E05291;
+    animation: heartbeat 2s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+
+/* ========================================
+   14. BAGIAN ANAK
+======================================== */
+
+.children-section {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.child-connector {
+    width: 2px;
+    height: 50px;
+    background: #D9A7C8;
+}
+
+.child-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(
+        135deg,
+        #FFF0F7,
+        #EDE9FE
+    );
+    border: 2px solid #DDA6CD;
+    border-radius: 22px;
+    padding: 25px 40px;
+    min-width: 300px;
+    box-shadow: 0 15px 35px rgba(150, 85, 125, 0.1);
+    cursor: pointer;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.child-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 20px 40px rgba(150, 85, 125, 0.17);
+}
+
+.child-icon {
+    width: 65px;
+    height: 65px;
+    min-width: 65px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #F3D5EA;
+    font-size: 32px;
+    transition: transform 0.3s ease;
+}
+
+.child-card:hover .child-icon {
+    transform: scale(1.1);
+}
+
+.child-card h2 {
+    margin: 5px 0;
+    font-size: 25px;
+    color: #6E3C68;
+}
+
+.child-card p {
+    color: #816B80;
+    font-size: 13px;
+}
+
+
+/* ========================================
+   15. MODAL DETAIL KELUARGA
+======================================== */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(55, 35, 53, 0.55);
+    backdrop-filter: blur(6px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease,
+                visibility 0.3s ease;
+    z-index: 1000;
+}
+
+.modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    width: 100%;
+    max-width: 380px;
+    padding: 40px 30px;
+    text-align: center;
+    background: #FFFFFF;
+    color: #493746;
+    border: 1px solid #F0D9E8;
+    border-radius: 25px;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.2);
+    position: relative;
+    transform: scale(0.85);
+    transition: transform 0.3s ease;
+}
+
+.modal.active .modal-content {
+    transform: scale(1);
+}
+
+
+/* Tombol tutup modal */
+
+.close-button {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background: #FCE7F3;
+    color: #A43B76;
+    font-size: 23px;
+    cursor: pointer;
+    transition: transform 0.2s ease,
+                background 0.2s ease;
+}
+
+.close-button:hover {
+    transform: rotate(90deg);
+    background: #F3D0E4;
+}
+
+.modal-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+#modalRelation {
+    font-size: 12px;
+    color: #C04483;
+    letter-spacing: 2px;
+}
+
+#modalName {
+    margin: 8px 0;
+    font-size: 25px;
+}
+
+#modalDescription {
+    color: #816B80;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   16. FOOTER
+======================================== */
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid #F0D9E8;
+    background: #FFF7FB;
+    color: #816B80;
+    transition: background 0.4s ease,
+                border-color 0.4s ease;
+}
+
+footer p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+footer span {
+    font-size: 11px;
+    color: #B5A0B2;
+}
+
+
+/* ========================================
+   17. DARK MODE
+======================================== */
+
+body.dark {
+    background: #211923;
+    color: #F9EAF5;
+}
+
+body.dark .hero {
+    background: linear-gradient(
+        135deg,
+        #382437,
+        #292238
+    );
+    border-color: #493249;
+}
+
+body.dark .logo,
+body.dark .hero h1,
+body.dark .side-title h2,
+body.dark .child-card h2 {
+    color: #F9D7EB;
+}
+
+body.dark .subtitle,
+body.dark .side-title span,
+body.dark .relation,
+body.dark .parent span,
+body.dark #modalRelation {
+    color: #F0A6D0;
+}
+
+body.dark .description,
+body.dark .person-card p,
+body.dark .child-card p,
+body.dark #modalDescription {
+    color: #D0BFD0;
+}
+
+body.dark .theme-button {
+    background: #382B3D;
+    border-color: #59435B;
+}
+
+body.dark .theme-button:hover {
+    background: #493248;
+}
+
+body.dark .family-button {
+    background: #B94C8C;
+}
+
+body.dark .family-button:hover {
+    background: #D05A9F;
+}
+
+body.dark .person-card,
+body.dark .parent {
+    background: #302538;
+    border-color: #503B51;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+body.dark .person-card:hover {
+    border-color: #BD78A8;
+}
+
+body.dark .main-card {
+    background: #38293B;
+    border-color: #805B83;
+}
+
+body.dark .person-icon {
+    background: #493248;
+}
+
+body.dark .connector,
+body.dark .parents-line,
+body.dark .child-connector {
+    background: #95658D;
+}
+
+body.dark .marriage {
+    color: #F0A6D0;
+}
+
+body.dark .child-card {
+    background: linear-gradient(
+        135deg,
+        #38283A,
+        #2D2940
+    );
+    border-color: #805B83;
+}
+
+body.dark .child-icon {
+    background: #493248;
+}
+
+body.dark .modal {
+    background: rgba(10, 5, 15, 0.75);
+}
+
+body.dark .modal-content {
+    background: #302538;
+    border-color: #503B51;
+    color: #F9EAF5;
+}
+
+body.dark .close-button {
+    background: #493248;
+    color: #F9EAF5;
+}
+
+body.dark .close-button:hover {
+    background: #62445F;
+}
+
+body.dark footer {
+    background: #1C151F;
+    border-color: #493249;
+    color: #D0BFD0;
+}
+
+body.dark footer span {
+    color: #A895AA;
+}
+
+
+/* ========================================
+   18. RESPONSIVE UNTUK HP DAN TABLET
+======================================== */
+
+@media (max-width: 900px) {
+    .family-tree {
+        gap: 45px 25px;
+        padding: 0 20px;
+    }
+
+    .grandparents {
+        gap: 10px;
+    }
+
+    .person-card {
+        padding: 16px 12px;
+        gap: 10px;
+    }
+
+    .person-icon {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        font-size: 23px;
+    }
+
+    .person-card h3 {
+        font-size: 14px;
+    }
+
+    .person-card p {
+        font-size: 10px;
+    }
+}
+
+@media (max-width: 750px) {
+    .hero {
+        min-height: 330px;
+    }
+
+    .navbar {
+        padding: 18px 20px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+
+    .hero-content {
+        padding: 35px 20px 45px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+        letter-spacing: 3px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+    .family-tree {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        margin: 50px auto;
+        padding: 0 20px;
+    }
+
+    .grandparents {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .person-card {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .person-card h3 {
+        font-size: 15px;
+    }
+
+    .person-card p {
+        font-size: 11px;
+    }
+
+    .parents-section,
+    .children-section {
+        grid-column: auto;
+    }
+
+    .parents-line {
+        width: 2px;
+        height: 40px;
+        margin-bottom: 20px;
+    }
+
+    .parents {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .parent {
+        width: 100%;
+        max-width: 280px;
+        padding: 18px 30px;
+    }
+
+    .child-card {
+        width: 100%;
+        max-width: 350px;
+        min-width: 0;
+        padding: 22px;
+        gap: 15px;
+    }
+
+    .child-icon {
+        width: 55px;
+        height: 55px;
+        min-width: 55px;
+        font-size: 28px;
+    }
+
+    .child-card h2 {
+        font-size: 22px;
+    }
+
+    .child-card p {
+        font-size: 12px;
+    }
+}
+
+
+/* ========================================
+   19. RESPONSIVE UNTUK HP KECIL
+======================================== */
+
+@media (max-width: 400px) {
+    .hero h1 {
+        font-size: 27px;
+        letter-spacing: 2px;
+    }
+
+    .grandparents {
+        grid-template-columns: 1fr;
+    }
+
+    .person-card {
+        padding: 18px;
+    }
+
+    .child-card {
+        padding: 18px;
+        gap: 12px;
+    }
+
+    .child-card h2 {
+        font-size: 20px;
+    }
+}
+
+
+/* ========================================
+   20. AKSESIBILITAS ANIMASI
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
